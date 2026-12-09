@@ -186,6 +186,10 @@ app:
           > to `BETA`. See the [Environment Variables](#environment-variables) section for
           > more details.
   changelog:
+    - version: 26.12.2
+      date: 2026-12-09
+      changes:
+        - 'Updated MakeMKV to version 2.1.0.'
     - version: 26.12.1
       date: 2026-12-05
       changes:
