@@ -33,7 +33,7 @@ RUN xx-verify \
     /opt/makemkv/lib/libmmbd.so.0
 
 # Build MakeMKV open source binaries.
-FROM --platform=$BUILDPLATFORM alpine:3.19 AS makemkv-oss
+FROM --platform=$BUILDPLATFORM alpine:3.20 AS makemkv-oss
 ARG TARGETPLATFORM
 ARG MAKEMKV_OSS_URL
 COPY --from=xx / /
@@ -46,7 +46,7 @@ RUN xx-verify \
     /tmp/makemkv-install/usr/bin/mmgplsrv
 
 # Pull base image.
-FROM jlesage/baseimage-gui:alpine-3.19-v4.15.3
+FROM jlesage/baseimage-gui:alpine-3.20-v4.15.3
 
 ARG DOCKER_IMAGE_VERSION
 ARG MAKEMKV_VERSION
