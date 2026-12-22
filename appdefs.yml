@@ -186,6 +186,11 @@ app:
           > to `BETA`. See the [Environment Variables](#environment-variables) section for
           > more details.
   changelog:
+    - version: 26.12.3
+      date: 2026-12-22
+      changes:
+        - 'Updated baseimage to version 4.15.4, which brings the following changes:'
+        - '2:The underlying distro packages have been updated to get all security updates.'
     - version: 26.12.2
       date: 2026-12-09
       changes:
